@@ -10,7 +10,7 @@ A simple web application that allows users to create profile cards using their n
 
 
 
-!\[Profile Card](Task2\_Profile\_Card.png)
+![Profile Card](Task2_Profile_Card.png)
 
 
 
